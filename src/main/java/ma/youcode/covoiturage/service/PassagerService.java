@@ -1,0 +1,17 @@
+package ma.youcode.covoiturage.service;
+
+import ma.youcode.covoiturage.dto.PassagerRequestDTO;
+import ma.youcode.covoiturage.dto.PassagerResponseDTO;
+
+import java.util.List;
+
+public interface PassagerService {
+
+    PassagerResponseDTO findById(Long id);
+
+    List<PassagerResponseDTO> findAll();
+
+    PassagerResponseDTO modifierPassager(Long id, PassagerRequestDTO dto);
+
+    PassagerResponseDTO findByEmail(String email);
+}
